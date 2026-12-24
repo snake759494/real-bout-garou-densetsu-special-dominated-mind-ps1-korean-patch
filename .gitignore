@@ -1,0 +1,11 @@
+work/
+기본셋/
+*.bin
+*.BIN
+*.cue
+*.xdelta
+*.ttf
+*.dll
+*.exe
+*.st
+__pycache__/

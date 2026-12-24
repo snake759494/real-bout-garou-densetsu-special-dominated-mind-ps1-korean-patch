@@ -1,0 +1,52 @@
+{
+  "version": "v1.0",
+  "game": "Real Bout Garou Densetsu Special - Dominated Mind (Japan) SLPM-86085",
+  "patches": [
+    {
+      "source_name": "Real Bout Garou Densetsu Special - Dominated Mind (Japan) (Track 01).bin",
+      "result_name": "Real Bout Garou Densetsu Special - Dominated Mind (Korean) (Track 01).bin",
+      "xdelta": "Real_Bout_Dominated_Mind_PS1_KO_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 13881977,
+        "md5": "541568065e91400b7b564292a0d0419f",
+        "sha1": "33cd455ea9f4f03f6501b00c23f20cbf537ae7a5",
+        "sha256": "8475c920a2a19a838e58ff6c3a3991ee18d8bb43b3ee96f06008142a59291d08"
+      },
+      "source": {
+        "size": 281985984,
+        "md5": "caf7074994aeab4f9067e4e26b71d78f",
+        "sha1": "d6376364528fb02c183b3a56829ad93426d15ad9",
+        "sha256": "5303d042f29bef11c59fec9a8fd68f37a692c08f87a89d335ca800d63c20becc"
+      },
+      "result": {
+        "size": 281985984,
+        "md5": "52c590443287cee9419236b948d7e3a7",
+        "sha1": "ff1384a4b266a4b1d3fe9082ebc0b8d4b64232d6",
+        "sha256": "9af3e014536cfc3adb3a4b9b8b02f2c80b1c67f61ebab0f8ba5895e70df2ddb8"
+      }
+    },
+    {
+      "source_name": "Real Bout Garou Densetsu Special - Dominated Mind (Japan) (Track 01).bin",
+      "result_name": "Real Bout Garou Densetsu Special - Dominated Mind (Korean, 16-9) (Track 01).bin",
+      "xdelta": "Real_Bout_Dominated_Mind_PS1_KO_16-9_v1.0.xdelta",
+      "xdelta_hash": {
+        "size": 13883861,
+        "md5": "a5d162776f408f25ff6152594023514c",
+        "sha1": "b4141ff8096a3a3a05f3b27ae784d1283b2bad5d",
+        "sha256": "e8b170830004da3785d55ab0bfece4fa2cadefbc6dbe1cefeddd343951dfdb07"
+      },
+      "source": {
+        "size": 281985984,
+        "md5": "caf7074994aeab4f9067e4e26b71d78f",
+        "sha1": "d6376364528fb02c183b3a56829ad93426d15ad9",
+        "sha256": "5303d042f29bef11c59fec9a8fd68f37a692c08f87a89d335ca800d63c20becc"
+      },
+      "result": {
+        "size": 281985984,
+        "md5": "8ac96868ba2b0b5c52edbd7d03924c81",
+        "sha1": "c2bd9fa547ebbcb9025c845cf627b61e799a1687",
+        "sha256": "0bac5c186f6e9342315655e97557c24e68bc1167883fa2321dfe324091c677a8"
+      }
+    }
+  ]
+}
